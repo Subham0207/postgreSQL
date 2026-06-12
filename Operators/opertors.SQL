@@ -1,3 +1,5 @@
--- @>
+-- @> -- GIN containment operator
 -- ?
 -- @@
+-- ->
+-- ->>
